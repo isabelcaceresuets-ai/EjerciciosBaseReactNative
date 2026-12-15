@@ -3,14 +3,14 @@ import { View, Text, Button, Alert } from 'react-native';
 export default function App() {
   return (
     <View>
-      <Text>UNIDAD EDUCATIVA TECNICO SALESIANO</Text>
+      <Text>MI AGENDA</Text>
       <Text>Menú principal</Text>
-      <Button title="CONTACTO"
-        onPress={() => Alert.alert('Contactanos', 'Aquí estarán tus cursos')} />
-      <Button title="OFERTA ACADEMICA"
-        onPress={() => Alert.alert('OFERTA ACADEMICA', 'Aquí estarán tus tareas')} />
-      <Button title="HORARIOS"
-        onPress={() => Alert.alert('CONTACTO', 'Aquí estará tu perfil')} />
+      <Button title="CLASES"
+        onPress={() => Alert.alert('Mis clases', 'Me encanta programa')} />
+      <Button title="ACTIVIDADES"
+        onPress={() => Alert.alert('Actividades', 'Escuchar musica')} />
+      <Button title="RECORDATORIOS"
+        onPress={() => Alert.alert('Recordatorios', 'Realizar las tareas')} />
     </View>
   );
 }
